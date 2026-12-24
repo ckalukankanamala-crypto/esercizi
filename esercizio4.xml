@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?> 
+<!--Definire i seguenti elementi:
+elemento root: TEI
+elementi figli:
+header (obbligatorio una occorrenza)
+facsimile (opzionale una occorrenza)
+text (obbligatorio almeno una occorrenza)
+Gli elementi header, facsimile e text hanno tutti un content
+model testuale-->
+<!DOCTYPE TEI [
+    <!ELEMENT TEI (header, facsimile?, text+)>
+    <!ELEMENT header (#PCDATA)>
+    <!ELEMENT facsimile (#PCDATA)>
+    <!ELEMENT text (#PCDATA | seg)*>
+    <!ELEMENT seg (#PCDATA)>
+
+    <!ATTLIST header
+        type CDATA #FIXED "intestazione"
+        lang NMTOKEN #IMPLIED>
+    <!ATTLIST facsimile
+        source CDATA #REQUIRED
+        ref IDREFS #IMPLIED>
+    <!ATTLIST text
+        id ID #REQUIRED
+        type CDATA #IMPLIED>
+]>
+<TEI>
+    <header type="intestazione" lang="it">Intestazione del documento</header>
+    <facsimile source="pagina1.jpg" ref="t1">Immagine</facsimile>
+    <text id="t1" type="prosa"> Testo con <seg> segmento</seg> innterno.</text>
+</TEI>

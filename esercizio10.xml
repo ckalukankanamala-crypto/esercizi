@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?> 
+<!--Modificare opportunamente il file template.xsl aggiungendo
+variabili, parametri e call template.-->
+<xsl:stylesheet xmlns:xsl="http://www.w3.org/1999/XSL/Transform"
+                xmlns:tei="http://www.tei-c.org/ns/1.0"
+                version="1.0">
+    <xsl:output method="html" encoding="UTF-8" indent="yes" />
+    <!-- metto il parametro globale-->
+     <xsl:param name="titoloIndice" select="'INDEX'" />
+     <!--variabile globale, salvo il titolo principale del documento-->
+     <xsl:variable name="docTitle" select="normalize-space(tei:TEI/tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:title)" />
+    <xsl:template match="/">
+        <html>
+            <head>
+               
+                <title>
+                    <xsl:value-of select="$docTitle" />
+                </title>
+
+                 <link rel="stylesheet" type="text/css" href="./mycss.css" />
+                <style>
+                    h1{
+                        color:blue;
+                    }
+                </style>
+            </head>
+            <body>
+                <!-- richiamoo al named template per l'intestazione passando un parametro -->
+                 <xsl:call-template name="intestazionePagina">
+                    <xsl:with-param name="sottotitolo" select="'Edizione Digitale TEI-XML'"/>
+                 </xsl:call-template>
+                <div class="index">
+                    <h1><xsl:value-of select="$titoloIndice" /></h1>
+                    <ul>
+                        <xsl:apply-templates select="//tei:div[@type='chapter']" mode="index" />
+                    </ul>
+                </div>
+
+                <div>
+                    <xsl:apply-templates select="child::node()" />
+                </div>
+                <!-- richiamo al named template-->
+                 <xsl:call-template name="footerInfo"/>
+            </body>
+        </html>
+    </xsl:template>
+
+    <!--named template 1, uso sia il parametro ricevuto sia la variabile  globale-->
+    <xsl:template name="intestazionePagina">
+        <xsl:param name="sottotitolo" select="'Documento TEI'"/>
+        <header>
+            <h1><xsl:value-of select="$docTitle"/></h1>
+            <p><em><xsl:value-of select="$sottotitolo"/></em></p>
+            <hr />
+        </header>
+    </xsl:template>
+
+    <!--named template 2, uso la variabile locale per contare i paragrafi-->
+    <xsl:template name="footerInfo">
+        <xsl:variable name="totParagrafi" select="count(//tei:body//tei:p)" />
+            <footer>
+                <hr />
+                <p>Totale paragrafi nel testo: <xsl:value-of select="$totParagrafi" /></p>
+            </footer>
+    </xsl:template>
+
+    <!--template sistemati con il namespace tei:-->
+
+    <xsl:template match="tei:div" mode="index">
+        <li>
+            <xsl:value-of select="tei:head" />
+        </li>
+    </xsl:template>
+        
+    <xsl:template match="tei:titleStmt/tei:title">
+        <h2>
+            <xsl:value-of select="." />
+        </h2>
+    </xsl:template>
+
+    <xsl:template match="tei:div/tei:head">
+        <h3>
+            <xsl:value-of select="." />
+        </h3>
+    </xsl:template>
+    
+    <xsl:template match="tei:persName">
+        <a href="http://">
+            <xsl:value-of select="current()/text()" />
+        </a>
+    </xsl:template>
+
+    <xsl:template match="tei:teiHeader">
+        <span>[identificativo del documento: <xsl:value-of select="@xml:id" />]</span>
+
+    </xsl:template>
+    
+</xsl:stylesheet>

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?> 
+<!--Codificare lettera Bellini utilizzando il tagset facsimile e il
+collegamento completo testo-immagine-->
+<TEI xmlS="http//:www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>Lettera di Vincenzo Bellini a Carlo Pepoli (26 giugno 1834)</title>
+                <respStmt>
+                    <resp>Codifica Tei a cura di</resp>
+                    <name>Chiara Kalukankanamalage</name>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <p>Esercitazione per il corso di Codifica di Testi</p>
+            </publicationStmt>
+            <sourceDesc>
+                <p>Lettera autografa di Vincenzo Bellini conservata al Museo Belliniano di Catania</p>  
+            </sourceDesc>
+        </fileDesc>
+    </teiHeader>
+
+    <facsimile xml:id="facs-bellini">
+        <surface xml:id="surf-lettera" start="#pb-1" ulx="0" uly="0" lrx="1000" lry="680">
+            <graphic url="lettera_bellini.jpg"/>  
+            <zone xml:id="z-data" corresp="#t-data" ulx="500" uly="10" lrx="985" lry="85"/>
+            <zone xml:id="z-testo" corresp="#t-testo" ulx="540" uly="88" lrx="985" lry="610"/>
+            <zone xml:id="z-firma" corresp="#t-firma" ulx="755" uly="615" lrx="985" lry="665"/>
+            <zone xml:id="z-indirizzo" corresp="#t-indirizzo" ulx="15" uly="135" lrx="495" lry="405"/>  
+        </surface>
+    </facsimile>
+
+<!--selezione del testo-->
+     <text xml:lang="it">
+         <body>
+             <div type="lettera">
+                <pb xml:id="pb-1" facs="#surf-lettera" n="1"/>
+
+                <opener>
+                   <dateline xml:id="t-data" facs="#z-data" xml:lang="fr">
+                     <lb n="1"/><date when="1834-06-26">Juin 26</date>: <placeName>Puteaux</placeName>- N 19 bis route de <placeName>Neuilly</placeName> 
+                   </dateline>
+                </opener>
+             <div type="messaggio" xml:id="t-testo" facs="#z-testo">
+                 <salute><lb n="2"/>Mio caro <persName>Carluccio</persName></salute>
+                 <p>
+                     <lb n="3"/>Avendo preso l'intero duetto e mancando in esso qualche cosetta, desidererei che tu t'incomodassi a venire à <placeName>Puteaux</placeName>per tutto fissare, e nell'istesso tempo darmi la sortita di <persName>Rubini</persName> se è terminata. T'aspetto in qual giorno, ed in qual'ora vorrei -  
+                 </p>
+             </div>
+
+             <closer xml:id="t-firma" facs="#z-firma">
+                 <salute>Addio - il tuo</salute>
+                <signed><persName>Vincenzo</persName></signed>
+            </closer>
+
+            <div type="indirizzo" xml:id="t-indirizzo" facs="#z-indirizzo" xml:lang="fr">
+               <address>
+                 <addrLine>à Monsieur le <persName>Comte Pepoli</persName></addrLine>
+                <addrLine>N 1: passage des petits Pères</addrLine>
+                <addrLine>à <placeName>Paris</placeName></addrLine>
+                </address>
+           </div>
+       </div>
+     </body>
+    </text>
+</TEI>

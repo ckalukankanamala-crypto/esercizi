@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?> 
+<!--codificare usando gli opportuni elementi TEI un articolo di
+rivista
+codificare usando gli opportuni elementi TEI una cartolina-->
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>Edward Cullen e la riscrittura del mito del vampiro nella cultura pop contemporanea</title>
+                <respStmt>
+                    <resp>Codifica TEI P5 a cura di</resp>
+                    <name>Chiara Kalukankanamalage</name>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <p>Esercitazione per il corso di Codifica di Testi</p>
+            </publicationStmt>
+            <sourceDesc>
+                <biblStruct>
+                    <analytic>
+                        <author>Chiara Kalukankanamalage</author>
+                        <title level="a">Edward Cullen e la riscrittura del mito del vampiro nella cultura pop contemporanea</title>
+                    </analytic>
+                    <monogr>
+                        <title level="j">Rivista di Studi sulla Letteratura Contemporanea</title>
+                        <imprint>
+                            <biblScope unit="volume">15</biblScope>
+                            <biblScope unit="issue">2</biblScope>
+                            <biblScope unit="page" from="78" to="91">78-91</biblScope>
+                            <date when="2025">2025</date>
+                        </imprint>
+                    </monogr>
+                </biblStruct>
+            </sourceDesc>
+        </fileDesc>
+    </teiHeader> 
+    <text xml:lang="it">
+        <body>
+            <div type="article">
+                <head type="main">Edward Cullen e la riscrittura del mito del vampiro</head>
+                <head type="sub">Dalla tradizione gotica al romanzo <foreign xml:lang="en">young adult</foreign></head>
+                <byline>di <docAuthor>Chiara Kalukankanamalage</docAuthor></byline>
+
+                <div type="abstract">
+                    <head>Sommario</head>
+                    <p>Il contributo esamina la figura di <name type="person">Edward Cullen</name>, protagonista della saga <title>Twilight</title> di <name type="person">Stephenie Meyer</name>, evidenziando come il personaggio trasformi gli archetipi del vampiro letterario in un modello romantico e tormentato.</p> 
+                </div>
+
+                <div type="section" n="1">
+                    <head>Dall'archetipo gotico al vampiro <soCalled>vegetariano</soCalled></head>
+                    <p>Nato a <name type="place">Chicago</name> nel <date when="1901">1901</date> come <name type="person">Edward Anthony Masen</name> e trasformato durante l'epidemia di influenza spagnola del <date when="1918">1918</date> da <name type="person">Carlisle Cullen</name>, <rs type="character">il giovane vampiro</rs> rompe con la tradizione ottocentesca inaugurata da <title>Dracula</title>. Rifiutando il sangue umano in favore di una dieta definita <term>vegetariana</term>, <name type="person">Edward</name> incarna il conflitto morale tra natura predatoria e autocontrollo etico.</p>
+                    <p>Anche le caratteristiche fisiche subiscono una risemantizzazione radicale: la luce solare non distrugge <rs type="character">il protagonista</rs>, ma ne fa brillare la pelle come diamante, spostando la figura dal registro dell'orrore a quello <term>romantico paranormale</term>.</p>
+                </div>
+
+                <div type="section" n="2">
+                    <head>Il legame con <name type="person">Bella Swan</name> e l'impatto mediatico</head>
+                    <p>Nella cittadina di <name type="place">Forks</name>, l'incontro con <name type="person">Bella Swan</name> trasforma <rs type="character">il vampiro centenario</rs> in un eroe protettivo e malinconico, reso celebre sul grande schermo dall'interpretazione di <name type="person">Robert Pattinson</name>.</p>
+                </div>
+            </div>
+        </body>
+    </text>
+</TEI>

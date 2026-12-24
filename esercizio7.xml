@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?> 
+<!--Marcare un testo plain text di circa 3000 caratteri a
+piacere.
+inserire prologo XML
+marcare la struttura usando gli elementi fin qui descritti in
+particolare marcare tutti i paragrafi usando <p> e la
+struttura editoriale usando <div>
+verificare che sia ben formato con xmllint
+salvare il file XML su github-->
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>Il gatto domestico: storia, anatomia e linguaggio di un compagno millenario- Edizione digitale</title>
+                <respStmt>
+                    <resp>Codifica TEI P5 a cura di</resp>
+                    <name>Chiara Kalukankanamalage</name>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <publisher>Università di Pisa- Corso di Codifica di testi</publisher>
+                <date when="2026-11-18">18 novembre 2026</date>
+                <availability status="free">
+                    <p>Documento realizzato per scopi didattici.</p>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+               <bibl>
+                   <title> Il gatto domestico: storia, anatomia e linguaggio di un compagno millenario</title>
+                   <date when="2026">2026</date>
+               </bibl>
+            </sourceDesc>
+        </fileDesc>
+    </teiHeader>
+    <text xml:lang="it">
+        <body>
+            <div type="articolo">
+                <head>Il gatto domestico: storia, anatomia e linguaggio di un compagno millenario</head>
+
+                <div type="sezione" n="1">
+                    <head>Origini e storia dell'addomesticato</head>
+                    <p>Il gatto domestico (<foreign xml:lang="la">Felis catus</foreign>) è uno dei mammiferi carnivori più diffusi nelle abitazioni di tutto il mondo, ma la sua storia evolutiva è profondamente diversa da quella di altri animali da compagnia. A differenza del cane, selezionato dall'uomo migliaia di anni fa per la caccia o la guardia, il felino si è avvicinato autonomamente agli insediamenti umani nella <name type="place">Mezzaluna Fertile</name> circa diecimila anni fa. La nascita dell'agricoltura e l'accumulo di cereali nei granai attirarono grandi quantità di roditori, offrendo ai progenitori selvatici (<foreign xml:lang="la">Felis lybica</foreign>) una fonte di cibo costante e abbondante. Si trattò dunque di una vera e propria <term>auto-addomesticazione mutualistica</term>: gli umani tolleravano e proteggevano questi abili predatori perché salvavano i raccolti dalle infestazioni, mentre i gatti ottenevano riparo e prede facili. Nell'antico <name type="place">Egitto</name> questo legame raggiunse il culmine culturale e religioso, elevando l'animale a simbolo sacro legato alla dea <name type="person">Bastet</name>, protettrice della casa e della fertilità, al punto che ucciderne uno era considerato un crimine gravissimo.</p>
+                </div>
+
+                <div type="sezione" n="2">
+                    <head>Anatomia e capacità sensoriali straordinarie</head>
+                    <p>Dal punto di vista biologico, il gatto conserva intatta l'architettura anatomica di un predatore solitario crepuscolare. Il suo scheletro è dotato di una colonna vertebrale estremamente flessibile e priva di una clavicola rigida, caratteristica che gli consente di passare attraverso fessure strettissime e di attivare il cosiddetto <soCalled>riflesso di raddrizzamento</soCalled>, ruotando il corpo a mezz'aria per atterrare sulle zampe. I sensi sono affinati per la caccia in condizioni di scarsa illuminazione: grazie al <term><foreign xml:lang="la">tapetum lucidum</foreign></term>, uno strato riflettente posto dietro la retina, la sua vista notturna è circa <emph>sei volte</emph> superiore a quella umana. Anche l'udito è eccezionale, capace di percepire frequenze fino a <num value="65">sessantacinque</num> kilohertz, ben oltre la soglia degli ultrasuoni emessi dai piccoli roditori. Le <term>vibrisse</term>, comunemente chiamate <mentioned>baffi</mentioned>, non sono semplici peli ma sofisticati recettori tattili collegati a terminazioni nervose profonde, indispensabili per valutare le distanze al buio e percepire le minime variazioni delle correnti d'aria.</p>
+                </div> 
+
+                <div type="sezione" n="3">
+                    <head>Comunicazione e comportamento sociale</head>
+                    <p>Nonostante la fama di animale solitario e indipendente, il gatto possiede un repertorio comunicativo complesso che combina segnali visivi, chimici e vocali. La posizione delle orecchie, la dilatazione delle pupille e il movimento della coda rivelano con precisione il suo stato emotivo, dalla curiosità rilassata fino all'allerta difensiva. Sul piano olfattivo, strofinare il muso o i fianchi contro oggetti e persone serve a depositare <term>feromoni facciali</term> per marcare un territorio sicuro e familiare. Sul fronte vocale, è interessante notare che il miagolio vero e proprio viene utilizzato <emph>quasi esclusivamente</emph> per interagire con gli esseri umani: tra gatti adulti la comunicazione avviene soprattutto tramite posture silenziose o vocalizzazioni gutturali, mentre il miagolio nasce come richiamo infantile dei cuccioli verso la madre, adattato poi per attirare la nostra attenzione e ottenere cibo, gioco o contatto.</p>
+                </div>
+            </div>
+        </body>
+    </text>
+</TEI>

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?> 
+<!--Trascrivere e codificare le prime righe della pagina seguente,
+selezionata dal sito del CDEC-->
+<!--25 Aprile 1920 – 23 Luglio 1940 – Vent'anni: (1
+appena il limitare della vita – ma(cancellato) breve e lumino-
+sa veramente, come dice il ricordo marmoreo –
+^come trama di vicende che si svolgono tra casa e scuola,^
+promessa, speranza, strazio. Concedete a chi
+^il formarsi e lo sbocciare di un'anima eletta, di un'intelligenza^
+l'ha conosciuto nella prima infanzia, di rievoca-
+^eccezionale:^
+re anche i ricordi di quei primi anni, sì felici,
+quando si apriva giocondamente alla vita(cancellato)-->
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>Manoscritto CDEC (IT-CDEC-ST0003-000032)- Trascrizione digitale</title>
+                <respStmt>
+                    <resp>Trascrizione e codifica TEI a cura di</resp>
+                    <name>Chiara Kalukankanamalage</name>
+                 </respStmt>
+            </titleStmt>
+            <publicationStmt>
+            </publicationStmt>
+            <sourceDesc>
+                 <msDesc>
+                     <msIdentifier>
+                        <repository> Centro di Documentazione Ebraica Contemporanea(CDEC)</repository>
+                        <idno>IT-CDEC-ST0003-000032</idno>
+                        </msIdentifier>
+                    </msDesc>
+                </sourceDesc>
+         </fileDesc>
+    </teiHeader>
+    <text xml:lang="it">
+        <body>
+            <div type="trascrizione">
+                <p>
+                    <lb n="1"/><hi rend="underline"><date when="1920-04-25">25 Aprile 1920</date> -<date when="1940-07-23">23 Luglio 1940</date></hi>- Vent'anni: (1
+                    <lb n="2"/>appena il limitare della vita - <del rend="overstrike">ma</del>breve e lumino<pc force="weak">-</pc>
+                    <lb n="3"/>sa veramente, come dice il ricordo marmoreo - 
+                    <lb n="4"/><add place="supralinear">come trama di vicende che si svolgono tra casa e scuola,</add> promessa, speranza, strazio. Concedete a chi
+                    <lb n="5"/><add place="supralinear">il formarsi e lo sbocciare di un'anima eletta, di un'intelligenza</add> l'ha conosciuto nella prima infanzia, di rievoca<pc force="weak">-</pc>
+                    <lb n="6"/><add place="supralinear">eccezionale:</add> re anche i ricordi di quei primi anni, sì felici,
+                    <lb n="7"/><del rend="overstrike">quando si apriva giocondamente alla vita</del>
+                </p>
+            </div>
+        </body>
+    </text>
+</TEI>

@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?> 
+<!--Utilizzare puntatori, note, lista, glossario marcare nomi, rs,
+term.-->
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Sfera Ebbasta: l'ascesa della trap italiana- Edizione digitale</title>
+        <respStmt>
+          <resp>Codifica TEI P5 a cura di</resp>
+          <name>Chiara Kalukankanamalage</name>
+          </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Università di Pisa- Corso di Codifica di testi</publisher>
+        <date when="2026-11-18">18 novembre 2026</date>
+        <availability status="free">
+          <p>Documento realizzato per scopi didattici.</p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Sfera Ebbasta: l'ascesa della trap italiana</title>
+          <date when="2026">2026</date>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <text xml:lang="it">
+    <body>
+       <div type="articolo">
+            <head>Sfera Ebbasta:L'ascesa della trap italiana</head>
+            <div type="sezione" n="1">
+                <head>Dalle origini a Cinisello Balsamo al successo internazionale</head>
+                <p><name type="person">Gionata Boschetti</name>, noto al grande pubblico come <name type="person"> Sfera Ebbasta</name><note n="1" place="foot" resp="Chiara">Nato a Sesto San Giovanni il 7 dicembre 1992 e cresciuto a Cinisello Balsamo (Milano).</note>, è considerato il pioniere della musica <term xml:id="term-trap"><foreign xml:lang="en">trap</foreign></term> in Italia. Emerso a metà degli anni duemiladieci grazie al sodalizio artistico con il produttore <name type="person">Charlie Charles</name>, <rs type="artist">il rapper lombardo</rs>ha rivoluzionato le classifiche nazionali portando sonorità influenzate dall'hip hop statunitense e un uso espressivo dell'<term xml:id="term-autotune"><foreign xml:lang="en">auto-tune</foreign></term>. Con l'album come <title>Rockstar</title> del <date when="2018">2018</date>, <rs type="artist">l'artista</rs> è stato il primo italiano a entrare nella classifica mondiale di <name type="org">Spotify</name>.</p>
+            </div>
+            
+            <div type="sezione" n="2">
+                <head>Tratti distintivi dello stile</head>
+                <p>Il successo del progetto musica si fonda su tre elementi chiari:</p>
+
+                <list type="simple">
+                    <head>Elementi principali della sua produzione:</head>
+                    <item>Basi caratterizzate da sub-basi profondi e <term xml:id="term-hihat"><foreign xml:lang="en">hi-hat</foreign></term> sincopati;</item>
+                    <item>Testi incentrati sul riscatto sociale della periferia e sull'immaginario del lusso;</item>
+                    <item>Collaborazioni internazionali con protagonisti della scena urban europea e americana</item>
+                </list>
+
+                <p>Per le definizioni dei termini musicali si rimanda al <ptr target="#glossario">glossario finale</ptr>.</p>
+            </div>
+
+            <div type="glossario" xml:id="glossario">
+                <head>Glossario musicale</head>
+                <list type="gloss">
+                    <head>Termini tecnici:</head>
+                    <label><term target="#term-trap"><foreign xml:lang="en">Trap</foreign></term></label>
+                    <item>Sottogenere musicale dell'hip hop nato negli Sati Uniti del Sud, caratterizzato da ritmiche scandite e atmosfere cupe.</item>
+                    <label><term target="#term-autotune"><foreign xml:lang="en">Auto-tune</foreign></term></label>
+                    <item>Software di correzione dell'intonazione vocale usato come effetto timbrico distintivo.</item>
+                    <label><term target="#term-hihat"><foreign xml:lang="en">Hi-hat</foreign></term></label>
+                    <item>Coppia di piatti della batteria che, nella produzione trap, viene programmata con suddivisioni ritmiche molto rapide.</item>
+                </list>
+            </div>
+        </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?> 
+<!--codificare usando gli opportuni elementi TEI un articolo di
+rivista
+codificare usando gli opportuni elementi TEI una cartolina-->
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>Cartolina da Roma a Milano per Claudia Mereu</title>
+                <respStmt>
+                    <res>Codifica a cura di</res>
+                    <name>Chiara Kalukankanamalage</name>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <p>Esercizio per il corso di Codifica di Testi.</p>
+            </publicationStmt>
+            <sourceDesc>
+                <p>Cartolina illustrata spedita da Roma a Milano.</p>
+            </sourceDesc>
+        </fileDesc>
+    </teiHeader>
+    <text xml:lang="it">
+        <body>
+            <div type="postcard">
+                <opener>
+                    <dateline><placeName>Roma</placeName>, <date when="2027-06-25">25 giugno 2027</date></dateline>
+                    <salute>Ciao <persName>Favetta</persName>,</salute>
+                </opener>
+
+                <p>Sono qui a Roma e ti sto pensando, come da tradizione ti mando la cartolina. Un giorno visiteremmo Roma mano nella mano e diventerà la nostra città eterna.</p>
+
+                <closer>
+                    <salute>Un bacio,</salute>
+                    <signed><persName>Chiara</persName></signed>
+                </closer>
+
+                <address>
+                    <addrLine><persName>Claudia Mereu</persName></addrLine>
+                    <addrLine><street>Via San Giovanni, 09</street></addrLine>
+                    <addrLine><postCode>20123</postCode><placeName>Milano</placeName></addrLine>
+                </address>
+            </div>
+        </body>
+    </text>
+</TEI>

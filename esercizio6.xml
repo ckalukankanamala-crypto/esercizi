@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?> 
+<!--includere all’interno di un documento XML la
+dichiarazione del tipo, definire internamente gli elementi e
+gli attributi e validare.
+inserire nel prologo di un documento XML la dichiarazione
+del tipo di documento e validare. -->
+<!DOCTYPE TEI SYSTEM "schema.dtd">
+<TEI>
+    <header type="intestazione" lang="it">Titolo</header>
+    <facsimile source="img.jpg">Foto</facsimile>
+    <testo id="t1">Ciao <seg>Chiara</seg></testo>
+</TEI>
